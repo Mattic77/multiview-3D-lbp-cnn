@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/models/
+data/images/
+data/manifest.csv
+resultats/
+*.pth
+*.pt
+*.pdf
+!rapport_tp.pdf
